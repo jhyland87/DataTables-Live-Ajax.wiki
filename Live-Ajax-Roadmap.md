@@ -4,4 +4,5 @@ Feature enhancements on ToDo list:
 * Work with local JSON objects as well as AJAX
 * Dynamic interval (Interval can be updated and will take effect after next update)
 * Event Handling (Optionally fire the preXhr.dt and xhr.dt events, as well as a custom events)
-* API to terminate polling
+* API Method to terminate polling
+* API Method to force check/update
